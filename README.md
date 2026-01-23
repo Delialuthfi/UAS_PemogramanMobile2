@@ -1,4 +1,3 @@
-Parenting Digital
 Parenting Digital adalah aplikasi untuk membantu orang tua mencatat dan memantau tumbuh-kembang anak, membaca artikel edukasi, menonton video, dan berkonsultasi dengan tenaga profesional. Proyek ini dibuat sebagai aplikasi web & mobile (Flutter) dengan integrasi Supabase untuk autentikasi dan penyimpanan data.
 
 Tujuan Pembuatan Aplikasi:
